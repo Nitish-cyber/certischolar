@@ -1,0 +1,156 @@
+// src/data/scholarships.js
+// 6 Scholarship Programs with details, eligibility criteria, benefits, quotas
+
+export const INITIAL_SCHOLARSHIPS = [
+  {
+    id: "SCH-001",
+    code: "MERIT-2026",
+    name: "Merit Scholarship 2026",
+    category: "Academic Merit",
+    description: "Awarded to high-achieving undergraduate students who demonstrate consistent academic excellence with percentage ≥ 80.0% and fully verified marksheets.",
+    awardAmount: "₹50,000 / year",
+    annualBudget: "₹62,25,000",
+    totalApplications: 1245,
+    eligibleCount: 782,
+    underReviewCount: 64,
+    recommendedCount: 603,
+    approvedCount: 450,
+    academicRequirement: "Minimum 80.0% Aggregate Percentage / 8.0 CGPA",
+    incomeRequirement: "No Income Ceiling",
+    categoryRequirement: "All Categories (General / OBC / SC / ST / EWS)",
+    requiredDocuments: [
+      "Semester VI Marksheet (Verified)",
+      "National Identity Document",
+      "Institutional Bonafide Certificate"
+    ],
+    applicationDeadline: "2026-09-30",
+    status: "Active",
+    badgeColor: "blue"
+  },
+  {
+    id: "SCH-002",
+    code: "EXCELLENCE-2026",
+    name: "Academic Excellence Award",
+    category: "Honors & Top Percentile",
+    description: "Institutional top-tier honor for students scoring above 90.0% aggregate percentage and ranking within top 5% of their engineering cohort.",
+    awardAmount: "₹75,000 / year + Citation",
+    annualBudget: "₹37,50,000",
+    totalApplications: 412,
+    eligibleCount: 148,
+    underReviewCount: 18,
+    recommendedCount: 124,
+    approvedCount: 88,
+    academicRequirement: "Minimum 90.0% Aggregate Percentage",
+    incomeRequirement: "No Income Ceiling",
+    categoryRequirement: "All Categories",
+    requiredDocuments: [
+      "All Semester Marksheets",
+      "Rank Certificate / Dean Endorsement",
+      "National Identity Document"
+    ],
+    applicationDeadline: "2026-09-15",
+    status: "Active",
+    badgeColor: "emerald"
+  },
+  {
+    id: "SCH-003",
+    code: "NEED-2026",
+    name: "Need-Based Financial Assistance Scheme",
+    category: "Socioeconomic Support",
+    description: "Targeted financial aid for meritorious students with family annual income at or below ₹3,00,000 per annum and minimum 65.0% academic marks.",
+    awardAmount: "₹40,000 / year + Tuition Waiver",
+    annualBudget: "₹80,000,000",
+    totalApplications: 980,
+    eligibleCount: 520,
+    underReviewCount: 82,
+    recommendedCount: 440,
+    approvedCount: 390,
+    academicRequirement: "Minimum 65.0% Aggregate Percentage",
+    incomeRequirement: "Family Annual Income ≤ ₹3,00,000 (Verified)",
+    categoryRequirement: "All Categories with Valid Income Certificate",
+    requiredDocuments: [
+      "Current Semester Marksheet",
+      "State Revenue Tehsildar Income Certificate",
+      "Bank Account Verification Passbook",
+      "Identity Document"
+    ],
+    applicationDeadline: "2026-10-15",
+    status: "Active",
+    badgeColor: "amber"
+  },
+  {
+    id: "SCH-004",
+    code: "WOMEN-TECH-2026",
+    name: "Women in Technology Fellowship",
+    category: "Diversity & Inclusion",
+    description: "Promoting female participation and research leadership in Science, Technology, Engineering, and Mathematics (STEM) disciplines.",
+    awardAmount: "₹60,000 / year + Industry Mentorship",
+    annualBudget: "₹45,000,000",
+    totalApplications: 530,
+    eligibleCount: 340,
+    underReviewCount: 29,
+    recommendedCount: 295,
+    approvedCount: 210,
+    academicRequirement: "Minimum 75.0% Aggregate Percentage in STEM Degree",
+    incomeRequirement: "Income ≤ ₹6,00,000 preferred",
+    categoryRequirement: "Female Candidates across all branches",
+    requiredDocuments: [
+      "Degree Marksheet",
+      "Statement of Purpose / Project Abstract",
+      "Bonafide College Identity"
+    ],
+    applicationDeadline: "2026-09-30",
+    status: "Active",
+    badgeColor: "purple"
+  },
+  {
+    id: "SCH-005",
+    code: "RESEARCH-2026",
+    name: "Undergraduate Research Support Grant",
+    category: "Innovation & Publications",
+    description: "Grants provided to undergraduate scholars with accepted or published peer-reviewed conference/journal manuscripts and minimum 85.0% percentage.",
+    awardAmount: "₹35,000 Grant + Travel Reimbursement",
+    annualBudget: "₹25,000,000",
+    totalApplications: 195,
+    eligibleCount: 88,
+    underReviewCount: 14,
+    recommendedCount: 72,
+    approvedCount: 50,
+    academicRequirement: "Minimum 85.0% Aggregate Percentage + Published Paper",
+    incomeRequirement: "No Income Ceiling",
+    categoryRequirement: "All Categories",
+    requiredDocuments: [
+      "Marksheet",
+      "Published Paper Acceptance / DOI Index",
+      "Faculty Advisor Recommendation"
+    ],
+    applicationDeadline: "2026-11-01",
+    status: "Active",
+    badgeColor: "cyan"
+  },
+  {
+    id: "SCH-006",
+    code: "INST-ASSIST-2026",
+    name: "Institutional Affirmative Assistance",
+    category: "Affirmative Action",
+    description: "Institutional aid for reserved category students (SC/ST/OBC-NCL/EWS) with family income below ₹4,50,000 maintaining regular semester progression.",
+    awardAmount: "₹30,000 / year",
+    annualBudget: "₹50,000,000",
+    totalApplications: 710,
+    eligibleCount: 460,
+    underReviewCount: 51,
+    recommendedCount: 390,
+    approvedCount: 320,
+    academicRequirement: "Minimum 60.0% Aggregate Percentage",
+    incomeRequirement: "Family Annual Income ≤ ₹4,50,000",
+    categoryRequirement: "Valid Government Issued Category Certificate",
+    requiredDocuments: [
+      "Marksheet",
+      "Competent Authority Category Certificate",
+      "Income Certificate"
+    ],
+    applicationDeadline: "2026-10-30",
+    status: "Active",
+    badgeColor: "indigo"
+  }
+];
